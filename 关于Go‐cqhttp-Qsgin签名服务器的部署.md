@@ -10,5 +10,5 @@
     - 仅支持Windows平台,带GUI界面
     - 使用此签名服务请更改监听端口，不能是**8080**端口！否则会与Bot端口冲突！
 ---
--  [unidbg-fetch-qsign-onekey](https://github.com/rhwong/unidbg-fetch-qsign-onekey) ：手动部署略微麻烦不建议新手使用 
+-  [unidbg-fetch-qsign](https://github.com/fuqiuluo/unidbg-fetch-qsign) ：手动部署略微麻烦不建议新手使用 
     - 支持多平台部署
